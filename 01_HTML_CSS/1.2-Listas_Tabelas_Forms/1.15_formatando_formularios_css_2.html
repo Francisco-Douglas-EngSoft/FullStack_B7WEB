@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formatando formulários no CSS - parte 2</title>
+    <style>
+        input,
+        button {
+            border: 1px solid #999;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        input:focus {
+            border-color: blue;
+            outline: none;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Estados de formulário</h1>
+    <form>
+        <input type="text" placeholder="Clique aqui">
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

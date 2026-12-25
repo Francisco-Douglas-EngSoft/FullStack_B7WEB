@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>O valor inherit</title>
+    <style>
+        .pai {
+            color: purple;
+            border: 2px solid purple;
+            padding: 10px;
+        }
+
+        .filho {
+            color: inherit;
+            border: inherit;
+        }
+    </style>
+</head>
+<body>
+    <h1>O valor inherit</h1>
+    <div class="pai">
+        <p class="filho">
+            Este parágrafo herda explicitamente a cor e a borda do elemento pai.
+        </p>
+    </div>
+</body>
+</html>

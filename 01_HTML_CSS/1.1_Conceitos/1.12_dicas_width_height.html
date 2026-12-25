@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dicas sobre width e height</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .caixa {
+            width: 100%;
+            max-width: 400px;
+            min-height: 100px;
+            padding: 20px;
+            border: 2px solid navy;
+        }
+
+        .imagem-responsiva {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dicas sobre width e height</h1>
+    <div class="caixa">
+        Esta caixa possui largura máxima e altura mínima.
+    </div>
+    <img
+        class="imagem-responsiva"
+        src="https://placehold.co/600x200"
+        alt="Imagem responsiva"
+    >
+</body>
+</html>

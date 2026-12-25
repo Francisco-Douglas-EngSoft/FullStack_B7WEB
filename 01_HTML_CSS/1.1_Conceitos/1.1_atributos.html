@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de atributos HTML</title>
+</head>
+<body>
+    <h1 id="titulo-principal" class="titulo" title="Título da página">
+        Exemplos de atributos em HTML
+    </h1>
+
+    <p class="descricao" data-tipo="explicacao">
+        Os atributos fornecem informações adicionais aos elementos HTML.
+    </p>
+
+    <a
+        href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Attributes"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Abrir documentação sobre atributos"
+    >
+        Consultar documentação
+    </a>
+
+    <h2>Imagem com atributos</h2>
+    <img
+        src="https://placehold.co/300x150"
+        alt="Imagem de exemplo"
+        width="300"
+        height="150"
+        title="Atributos src, alt, width e height"
+    >
+
+    <h2>Formulário com atributos</h2>
+    <form action="#" method="post">
+        <label for="nome">Nome:</label>
+        <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite seu nome"
+            required
+        >
+
+        <label for="idade">Idade:</label>
+        <input
+            type="number"
+            id="idade"
+            name="idade"
+            min="18"
+            max="100"
+            value="18"
+        >
+
+        <label>
+            <input type="checkbox" name="aceite" value="sim" checked>
+            Aceito os termos
+        </label>
+
+        <button type="submit">Enviar</button>
+        <button type="button" disabled>Botão desabilitado</button>
+    </form>
+
+    <p hidden>Este texto não aparece porque o atributo hidden está ativo.</p>
+</body>
+</html>
